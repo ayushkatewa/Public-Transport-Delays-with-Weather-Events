@@ -83,5 +83,4 @@ If you encounter any bugs, have questions, or want to suggest an improvement, pl
 
 Pull Requests are always welcome.
 
-## 👨‍💻 Maintainers
-This project was built and is currently maintained by **[Har-dik25](https://github.com/Har-dik25)**.
+
